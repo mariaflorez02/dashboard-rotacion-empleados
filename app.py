@@ -397,7 +397,4 @@ permanecen en la empresa tienden a calificarlo mejor, por lo que podría ser una
 
 - Explorar más afondo las causas de la rotación de empleados con cargos altos y sueldos elevados, ya que no se ha podido determinar que los factores 
 analizados en este estudio sean los que motivan su salida de la empresa.
-
-- Explorar más a fondo las variables de opciones sobre acciones y compromiso con el trabajo y su relación con otras variables,  
-en este análisis no se profundizó en estas por ser relaciones muy leves, pero pueden dar indicios para diseñar estrategias de retención.
 """)
