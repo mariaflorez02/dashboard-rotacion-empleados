@@ -7,21 +7,16 @@ A partir de esto se realizó un análisis exploratorio EDA para identificar las 
 ## Link para ir al dashboard (Streamlit Community)
 https://dashboard-rotacion-empleados-cvch4jpvgpnyx2zhvvlbnd.streamlit.app/ 
 
-<img width="1907" height="999" alt="Screenshot 2026-11-28 194235" src="https://github.com/user-attachments/assets/44c68d2d-4aac-4fcc-8df9-38b16a311b95" />
-
-<img width="1907" height="1015" alt="Screenshot 2026-11-28 194315" src="https://github.com/user-attachments/assets/c66b14c3-4a72-4451-893a-1900883b0268" />
-
-<img width="1907" height="1008" alt="Screenshot 2026-11-28 194351" src="https://github.com/user-attachments/assets/3f70d4e9-2678-4945-9ac2-94dd72fc0083" />
+<img width="1907" height="1009" alt="Screenshot 2026-11-30 182701" src="https://github.com/user-attachments/assets/43cbfde9-4e57-4a9d-9463-58e4529dc810" />
+<img width="1907" height="1011" alt="Screenshot 2026-11-30 182736" src="https://github.com/user-attachments/assets/d7b12627-4783-4228-83e7-4fb8fe3629fd" />
+<img width="1907" height="1007" alt="Screenshot 2026-11-30 182809" src="https://github.com/user-attachments/assets/f7ade4e9-6f17-4f33-a4d3-196bc4fa5a91" />
 
 ## Hallazgos principales del EDA
-- Los empleados que más se van de la empresa pertenecen a los cargos de representante de ventas (39.8%), técnico de laboratorio (23.9%) y recursos humanos (23.1%), que pertenecen a los niveles de trabajo 1, 2 y 3 es decir empleados con menos años de experiencia y que ganan menos dinero (en el nivel 3 los empleados en promedio ganan 10,000), mientras que los empleados que menos se van de la empresa son los directores de investigación (2,5%) y gerentes (4.9%) que pertenecen a los niveles de trabajo 4 y 5, es decir empleados con más años de experiencia y que ganan más dinero (en el nivel 5 los empleados en promedio ganan 19,000).
-
-- Las horas extra (si o no) se relaciona moderadamente con la rotación, ya que hay una diferencia significativa de las horas extra entre los que se fueron y los que se quedaron que descarta que sea una casualidad, pero solo un poco más del 50% de los que hicieron horas extra se fueron de la empresa. Esta es una 
-característica que no se asocia con el nivel de experiencia, ingresos o edad, por lo que no se ha podido determinar si se asocia con otras variables.
-
-- Hay más cantidad de hombres que de mujeres en la empresa (60 % frente a 40 %), pero los sueldos y la rotación son similares en ambos géneros y en los dos grupos quienes se van tienen sueldos más bajos.
-
--  La satisfacción de los empleados con el ambiente laboral (escala del 1-4) es mayor en los empleados que se quedaron que en los que se fueron, aunque los que se fueron y los que se quedaron están repartidos en los 4 niveles, los que se quedaron tienen una mayor proporción en los niveles 3 y 4 (un poco más del 60% sumando los 2 niveles), mientras que los que se fueron tienen una mayor proporción en el nivel 1 (30%). 
+- **Los cargos de nivel bajo son los que más se van.** Representantes de ventas (39.8%), técnicos de laboratorio (23.9%) y recursos humanos (23.1%). Pertenecen a los niveles 1, 2 y 3: menos años de experiencia y menores ingresos (en el nivel 3 ganan en promedio 10,000).
+- **Los cargos de nivel alto son los que menos se van.** Directores de investigación (2.5%) y gerentes (4.9%), de los niveles 4 y 5: más experiencia y mayores ingresos (en el nivel 5 ganan en promedio 19,000).
+- **Las horas extra se relacionan moderadamente con la rotación.** La diferencia entre quienes se fueron y quienes se quedaron descarta que sea casualidad, pero solo un poco más del 50% de los que hicieron horas extra se fueron. No se asocia con experiencia, ingresos o edad, y no se pudo determinar si se asocia con otras variables.
+- **El género no marca diferencia.** Hay más hombres que mujeres (60 % frente a 40 %), pero los sueldos y la rotación son similares en ambos géneros; en los dos grupos, quienes se van tienen sueldos más bajos.
+- **Quienes se quedaron valoran mejor el ambiente laboral (escala 1-4).** Un poco más del 60% de ellos está en los niveles 3 y 4, mientras que quienes se fueron se concentran más en el nivel 1 (30%). Ambos grupos están repartidos en los 4 niveles.
 
 ## Instrucciones de instalación y ejecución local
 ### Requisitos previos
