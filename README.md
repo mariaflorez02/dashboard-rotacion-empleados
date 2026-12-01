@@ -26,8 +26,8 @@ https://dashboard-rotacion-empleados-cvch4jpvgpnyx2zhvvlbnd.streamlit.app/
 **1. Obtener el proyecto**
 - Opción A, con Git:
   ```bash
-  git clone https://github.com/<tu-usuario>/<nombre-del-repositorio>.git
-  cd <nombre-del-repositorio>
+  git clone https://github.com/mariaflorez02/dashboard-rotacion-empleados.git
+  cd dashboard-rotacion-empleados
   ```
 - Opción B, sin Git: en la página del repositorio pulsa **Code → Download ZIP**, descomprime la carpeta y abre una terminal dentro de ella.
 
